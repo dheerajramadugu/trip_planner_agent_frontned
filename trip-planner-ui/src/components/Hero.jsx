@@ -1,6 +1,8 @@
 import heroImage from "../assets/hero-bg.png";
+import { useNavigate } from "react-router-dom";
 
 function Hero() {
+  const navigate = useNavigate();
   return (
     <section className="relative w-full min-h-screen overflow-hidden">
 
@@ -30,7 +32,10 @@ function Hero() {
           </p>
 
           <div className="flex justify-center md:justify-start">
-            <button className="mt-6 bg-teal-400 hover:bg-teal-500 text-white px-6 py-3 rounded-md text-sm md:text-base font-medium transition">
+            <button
+              onClick={() => navigate("/planner")}
+              className="mt-6 bg-teal-400 hover:bg-teal-500 text-white px-6 py-3 rounded-md text-sm md:text-base font-medium transition"
+            >
               Start Trip
             </button>
           </div>
