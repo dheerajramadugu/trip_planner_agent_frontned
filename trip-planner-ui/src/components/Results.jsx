@@ -11,12 +11,12 @@ function Results({ data }) {
   };
 
   return (
-    <div className="mt-12 space-y-12 text-left">
+    <div className="mt-8 md:mt-12 space-y-8 md:space-y-12 text-left">
 
       {/* Trip Header */}
-      <div className="bg-white/80 backdrop-blur-md p-6 rounded-xl shadow-sm border border-slate-100">
+      <div className="bg-white/80 backdrop-blur-md p-4 md:p-6 rounded-xl shadow-sm border border-slate-100">
 
-        <h2 className="text-2xl font-bold text-slate-900">
+        <h2 className="text-xl md:text-2xl font-bold text-slate-900">
           {data.origin} → {data.destination}
         </h2>
 
@@ -29,7 +29,7 @@ function Results({ data }) {
       {/* Itinerary */}
       <div>
 
-        <h3 className="text-xl font-semibold text-slate-900 mb-4 flex items-center gap-2">
+        <h3 className="text-lg md:text-xl font-semibold text-slate-900 mb-4 flex items-center gap-2">
           <FaRoute className="text-teal-500" />
           Itinerary
         </h3>
@@ -40,7 +40,7 @@ function Results({ data }) {
 
             <div
               key={day}
-              className="bg-white p-5 rounded-lg shadow-sm border border-slate-100 transition hover:shadow-md"
+              className="bg-white p-4 md:p-5 rounded-lg shadow-sm border border-slate-100 transition hover:shadow-md"
             >
 
               <p className="font-semibold capitalize mb-2 text-slate-800">
@@ -62,18 +62,18 @@ function Results({ data }) {
       {/* Flights */}
       <div>
 
-        <h3 className="text-xl font-semibold text-slate-900 mb-4 flex items-center gap-2">
+        <h3 className="text-lg md:text-xl font-semibold text-slate-900 mb-4 flex items-center gap-2">
           <FaPlane className="text-teal-500" />
           Flights
         </h3>
 
-        <div className="grid md:grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
 
           {data.flights?.map((flight, i) => (
 
             <div
               key={i}
-              className="bg-white p-5 rounded-lg shadow-sm border border-slate-100 transition hover:shadow-md"
+              className="bg-white p-4 md:p-5 rounded-lg shadow-sm border border-slate-100 transition hover:shadow-md"
             >
 
               <p className="font-semibold text-slate-800">
@@ -107,18 +107,18 @@ function Results({ data }) {
       {/* Hotels */}
       <div>
 
-        <h3 className="text-xl font-semibold text-slate-900 mb-4 flex items-center gap-2">
+        <h3 className="text-lg md:text-xl font-semibold text-slate-900 mb-4 flex items-center gap-2">
           <FaHotel className="text-teal-500" />
           Hotels
         </h3>
 
-        <div className="grid md:grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
 
           {data.hotels?.map((hotel, i) => (
 
             <div
               key={i}
-              className="bg-white p-5 rounded-lg shadow-sm border border-slate-100 transition hover:shadow-md"
+              className="bg-white p-4 md:p-5 rounded-lg shadow-sm border border-slate-100 transition hover:shadow-md"
             >
 
               <p className="font-semibold text-slate-800">
@@ -140,18 +140,18 @@ function Results({ data }) {
       {/* Restaurants */}
       <div>
 
-        <h3 className="text-xl font-semibold text-slate-900 mb-4 flex items-center gap-2">
+        <h3 className="text-lg md:text-xl font-semibold text-slate-900 mb-4 flex items-center gap-2">
           <MdRestaurant className="text-teal-500" />
           Restaurants
         </h3>
 
-        <div className="grid md:grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
 
           {data.restaurants?.map((restaurant, i) => (
 
             <div
               key={i}
-              className="bg-white p-5 rounded-lg shadow-sm border border-slate-100 transition hover:shadow-md"
+              className="bg-white p-4 md:p-5 rounded-lg shadow-sm border border-slate-100 transition hover:shadow-md"
             >
 
               <p className="font-semibold text-slate-800">

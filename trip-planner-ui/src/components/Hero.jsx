@@ -15,9 +15,9 @@ function Hero() {
       <div className="absolute inset-0 bg-gradient-to-r from-black/40 via-black/20 to-transparent"></div>
 
       {/* Hero Content */}
-      <div className="relative z-10 flex items-center h-screen px-6 md:px-12">
+      <div className="relative z-10 flex items-center justify-center md:justify-start h-screen px-4 md:px-12">
 
-        <div className="max-w-md md:max-w-lg text-white">
+        <div className="max-w-md md:max-w-lg text-white text-center md:text-left">
 
           <h1 className="text-3xl md:text-5xl font-bold leading-tight">
             Your Journey
@@ -29,9 +29,11 @@ function Hero() {
             Plan flights, hotels and restaurants with one AI prompt.
           </p>
 
-          <button className="mt-6 bg-teal-400 hover:bg-teal-500 text-white px-6 py-3 rounded-md text-sm md:text-base font-medium transition">
-            Start Trip
-          </button>
+          <div className="flex justify-center md:justify-start">
+            <button className="mt-6 bg-teal-400 hover:bg-teal-500 text-white px-6 py-3 rounded-md text-sm md:text-base font-medium transition">
+              Start Trip
+            </button>
+          </div>
 
         </div>
 

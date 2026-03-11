@@ -19,7 +19,7 @@ function ChatInput({ onResult, onLoading, examplePrompt }) {
     setLoading(true);
     onLoading(true);
 
-    const response = await fetch("http://localhost:8000/plan-trip", {
+    const response = await fetch(`${import.meta.env.VITE_API_URL}/plan-trip`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -50,7 +50,7 @@ function ChatInput({ onResult, onLoading, examplePrompt }) {
 
         <button
           onClick={handleSubmit}
-          className="bg-teal-400 hover:bg-teal-500 text-white px-6 py-3 rounded-md font-medium transition"
+          className="w-full md:w-auto bg-teal-400 hover:bg-teal-500 text-white px-6 py-3 rounded-md font-medium transition"
         >
           {loading ? "Generating..." : "Generate"}
         </button>

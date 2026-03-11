@@ -30,7 +30,7 @@ function PlannerPage() {
 
      <div className="absolute inset-0 bg-gradient-to-b from-teal-50/80 via-white/30 to-white"></div>
 
-      <div className="relative z-10 max-w-4xl mx-auto px-6 py-28 text-center">
+      <div className="relative z-10 max-w-4xl mx-auto px-4 md:px-6 py-20 md:py-28 text-center">
 
         <h1 className="text-3xl md:text-4xl font-bold text-slate-900">
           Plan Smarter with MakeTrip
