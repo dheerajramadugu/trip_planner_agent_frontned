@@ -10,7 +10,7 @@ This React application allows users to generate travel plans using natural langu
 
 Frontend Application
 
-https://your-vercel-url
+https://trip-planner-agent-frontned.vercel.app
 
 ---
 
@@ -116,7 +116,7 @@ grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3
 
 Create a .env file:
 
-VITE_API_URL=https://your-render-backend-url
+VITE_API_URL=https://trip-planner-agent-i18a.onrender.com
 
 ---
 
